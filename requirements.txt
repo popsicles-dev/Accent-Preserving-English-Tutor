@@ -1,0 +1,6 @@
+openai-whisper
+pronouncing
+librosa
+numpy
+python-Levenshtein
+soundfile
